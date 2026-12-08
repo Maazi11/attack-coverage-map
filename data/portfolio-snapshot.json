@@ -1,0 +1,541 @@
+[
+ {
+  "repo": "auth-log-attack-detector",
+  "technique": "T1021.001",
+  "source": "rules/default_rules.yaml",
+  "detection": "AUTH-010",
+  "kind": "detection"
+ },
+ {
+  "repo": "auth-log-attack-detector",
+  "technique": "T1070.001",
+  "source": "rules/default_rules.yaml",
+  "detection": "AUTH-006",
+  "kind": "detection"
+ },
+ {
+  "repo": "auth-log-attack-detector",
+  "technique": "T1078",
+  "source": "rules/default_rules.yaml",
+  "detection": "AUTH-003",
+  "kind": "detection"
+ },
+ {
+  "repo": "auth-log-attack-detector",
+  "technique": "T1078",
+  "source": "rules/default_rules.yaml",
+  "detection": "AUTH-007",
+  "kind": "detection"
+ },
+ {
+  "repo": "auth-log-attack-detector",
+  "technique": "T1078",
+  "source": "rules/default_rules.yaml",
+  "detection": "AUTH-010",
+  "kind": "detection"
+ },
+ {
+  "repo": "auth-log-attack-detector",
+  "technique": "T1098",
+  "source": "rules/default_rules.yaml",
+  "detection": "AUTH-005",
+  "kind": "detection"
+ },
+ {
+  "repo": "auth-log-attack-detector",
+  "technique": "T1110",
+  "source": "rules/default_rules.yaml",
+  "detection": "AUTH-003",
+  "kind": "detection"
+ },
+ {
+  "repo": "auth-log-attack-detector",
+  "technique": "T1110",
+  "source": "rules/default_rules.yaml",
+  "detection": "AUTH-008",
+  "kind": "detection"
+ },
+ {
+  "repo": "auth-log-attack-detector",
+  "technique": "T1110.001",
+  "source": "rules/default_rules.yaml",
+  "detection": "AUTH-001",
+  "kind": "detection"
+ },
+ {
+  "repo": "auth-log-attack-detector",
+  "technique": "T1110.003",
+  "source": "rules/default_rules.yaml",
+  "detection": "AUTH-002",
+  "kind": "detection"
+ },
+ {
+  "repo": "auth-log-attack-detector",
+  "technique": "T1136.001",
+  "source": "rules/default_rules.yaml",
+  "detection": "AUTH-004",
+  "kind": "detection"
+ },
+ {
+  "repo": "auth-log-attack-detector",
+  "technique": "T1548.003",
+  "source": "rules/default_rules.yaml",
+  "detection": "AUTH-009",
+  "kind": "detection"
+ },
+ {
+  "repo": "sigma-detection-ir-lab",
+  "technique": "T1003.001",
+  "source": "rules/proc_access_win_lsass_access.yml",
+  "detection": "Suspicious Access to LSASS Memory",
+  "kind": "detection"
+ },
+ {
+  "repo": "sigma-detection-ir-lab",
+  "technique": "T1003.001",
+  "source": "rules/proc_creation_win_comsvcs_minidump.yml",
+  "detection": "LSASS Dump via comsvcs.dll MiniDump",
+  "kind": "detection"
+ },
+ {
+  "repo": "sigma-detection-ir-lab",
+  "technique": "T1027",
+  "source": "rules/proc_creation_win_powershell_encoded.yml",
+  "detection": "PowerShell Encoded Command",
+  "kind": "detection"
+ },
+ {
+  "repo": "sigma-detection-ir-lab",
+  "technique": "T1033",
+  "source": "rules/proc_creation_win_account_discovery.yml",
+  "detection": "Account and Privileged Group Discovery",
+  "kind": "detection"
+ },
+ {
+  "repo": "sigma-detection-ir-lab",
+  "technique": "T1053.005",
+  "source": "rules/proc_creation_win_schtasks_persistence.yml",
+  "detection": "Scheduled Task Created From Command Line",
+  "kind": "detection"
+ },
+ {
+  "repo": "sigma-detection-ir-lab",
+  "technique": "T1059.001",
+  "source": "rules/proc_creation_win_powershell_encoded.yml",
+  "detection": "PowerShell Encoded Command",
+  "kind": "detection"
+ },
+ {
+  "repo": "sigma-detection-ir-lab",
+  "technique": "T1070.001",
+  "source": "rules/proc_creation_win_event_log_cleared.yml",
+  "detection": "Windows Event Log Cleared With wevtutil",
+  "kind": "detection"
+ },
+ {
+  "repo": "sigma-detection-ir-lab",
+  "technique": "T1087.002",
+  "source": "rules/proc_creation_win_account_discovery.yml",
+  "detection": "Account and Privileged Group Discovery",
+  "kind": "detection"
+ },
+ {
+  "repo": "sigma-detection-ir-lab",
+  "technique": "T1105",
+  "source": "rules/proc_creation_win_certutil_download.yml",
+  "detection": "Certutil Used to Download a File",
+  "kind": "detection"
+ },
+ {
+  "repo": "sigma-detection-ir-lab",
+  "technique": "T1204.002",
+  "source": "rules/proc_creation_win_office_spawns_shell.yml",
+  "detection": "Office Application Spawns Shell or Script Host",
+  "kind": "detection"
+ },
+ {
+  "repo": "sigma-detection-ir-lab",
+  "technique": "T1218.011",
+  "source": "rules/proc_creation_win_comsvcs_minidump.yml",
+  "detection": "LSASS Dump via comsvcs.dll MiniDump",
+  "kind": "detection"
+ },
+ {
+  "repo": "sigma-detection-ir-lab",
+  "technique": "T1490",
+  "source": "rules/proc_creation_win_shadow_copy_deletion.yml",
+  "detection": "Volume Shadow Copies Deleted",
+  "kind": "detection"
+ },
+ {
+  "repo": "sigma-detection-ir-lab",
+  "technique": "T1562.001",
+  "source": "rules/proc_creation_win_defender_tampering.yml",
+  "detection": "Microsoft Defender Protection Disabled via PowerShell",
+  "kind": "detection"
+ },
+ {
+  "repo": "sigma-detection-ir-lab",
+  "technique": "T1566.001",
+  "source": "rules/proc_creation_win_office_spawns_shell.yml",
+  "detection": "Office Application Spawns Shell or Script Host",
+  "kind": "detection"
+ },
+ {
+  "repo": "kql-threat-hunting",
+  "technique": "T1003.001",
+  "source": "hunts/H03-lsass-dump-comsvcs.kql",
+  "detection": "H03",
+  "kind": "detection"
+ },
+ {
+  "repo": "kql-threat-hunting",
+  "technique": "T1027",
+  "source": "hunts/H01-office-encoded-powershell.kql",
+  "detection": "H01",
+  "kind": "detection"
+ },
+ {
+  "repo": "kql-threat-hunting",
+  "technique": "T1059",
+  "source": "hunts/H08-rare-parent-child.kql",
+  "detection": "H08",
+  "kind": "detection"
+ },
+ {
+  "repo": "kql-threat-hunting",
+  "technique": "T1059.001",
+  "source": "hunts/H01-office-encoded-powershell.kql",
+  "detection": "H01",
+  "kind": "detection"
+ },
+ {
+  "repo": "kql-threat-hunting",
+  "technique": "T1071.001",
+  "source": "hunts/H07-beaconing.kql",
+  "detection": "H07",
+  "kind": "detection"
+ },
+ {
+  "repo": "kql-threat-hunting",
+  "technique": "T1098",
+  "source": "hunts/H04-local-admin-add.kql",
+  "detection": "H04",
+  "kind": "detection"
+ },
+ {
+  "repo": "kql-threat-hunting",
+  "technique": "T1105",
+  "source": "hunts/H02-certutil-download.kql",
+  "detection": "H02",
+  "kind": "detection"
+ },
+ {
+  "repo": "kql-threat-hunting",
+  "technique": "T1110.003",
+  "source": "hunts/H06-password-spray.kql",
+  "detection": "H06",
+  "kind": "detection"
+ },
+ {
+  "repo": "kql-threat-hunting",
+  "technique": "T1136.001",
+  "source": "hunts/H04-local-admin-add.kql",
+  "detection": "H04",
+  "kind": "detection"
+ },
+ {
+  "repo": "kql-threat-hunting",
+  "technique": "T1140",
+  "source": "hunts/H02-certutil-download.kql",
+  "detection": "H02",
+  "kind": "detection"
+ },
+ {
+  "repo": "kql-threat-hunting",
+  "technique": "T1204.002",
+  "source": "hunts/H08-rare-parent-child.kql",
+  "detection": "H08",
+  "kind": "detection"
+ },
+ {
+  "repo": "kql-threat-hunting",
+  "technique": "T1490",
+  "source": "hunts/H05-shadow-copy-deletion.kql",
+  "detection": "H05",
+  "kind": "detection"
+ },
+ {
+  "repo": "kql-threat-hunting",
+  "technique": "T1566.001",
+  "source": "hunts/H01-office-encoded-powershell.kql",
+  "detection": "H01",
+  "kind": "detection"
+ },
+ {
+  "repo": "kql-threat-hunting",
+  "technique": "T1573",
+  "source": "hunts/H07-beaconing.kql",
+  "detection": "H07",
+  "kind": "detection"
+ },
+ {
+  "repo": "phishing-email-analyzer",
+  "technique": "T1204.002",
+  "source": "src/phishscan/checks.py",
+  "detection": "ATT-EXECUTABLE",
+  "kind": "detection"
+ },
+ {
+  "repo": "phishing-email-analyzer",
+  "technique": "T1204.002",
+  "source": "src/phishscan/checks.py",
+  "detection": "ATT-MACRO",
+  "kind": "detection"
+ },
+ {
+  "repo": "phishing-email-analyzer",
+  "technique": "T1566",
+  "source": "src/phishscan/checks.py",
+  "detection": "AUTH-DMARC",
+  "kind": "detection"
+ },
+ {
+  "repo": "phishing-email-analyzer",
+  "technique": "T1566",
+  "source": "src/phishscan/checks.py",
+  "detection": "AUTH-SPF",
+  "kind": "detection"
+ },
+ {
+  "repo": "phishing-email-analyzer",
+  "technique": "T1566",
+  "source": "src/phishscan/checks.py",
+  "detection": "SENDER-LOOKALIKE",
+  "kind": "detection"
+ },
+ {
+  "repo": "phishing-email-analyzer",
+  "technique": "T1566.001",
+  "source": "src/phishscan/checks.py",
+  "detection": "ATT-ARCHIVE",
+  "kind": "detection"
+ },
+ {
+  "repo": "phishing-email-analyzer",
+  "technique": "T1566.001",
+  "source": "src/phishscan/checks.py",
+  "detection": "ATT-EXECUTABLE",
+  "kind": "detection"
+ },
+ {
+  "repo": "phishing-email-analyzer",
+  "technique": "T1566.001",
+  "source": "src/phishscan/checks.py",
+  "detection": "ATT-MACRO",
+  "kind": "detection"
+ },
+ {
+  "repo": "phishing-email-analyzer",
+  "technique": "T1566.002",
+  "source": "src/phishscan/checks.py",
+  "detection": "CONTENT-CREDS",
+  "kind": "detection"
+ },
+ {
+  "repo": "phishing-email-analyzer",
+  "technique": "T1566.002",
+  "source": "src/phishscan/checks.py",
+  "detection": "URL-*",
+  "kind": "detection"
+ },
+ {
+  "repo": "phishing-email-analyzer",
+  "technique": "T1583.001",
+  "source": "src/phishscan/checks.py",
+  "detection": "SENDER-LOOKALIKE",
+  "kind": "detection"
+ },
+ {
+  "repo": "phishing-email-analyzer",
+  "technique": "T1585.002",
+  "source": "src/phishscan/checks.py",
+  "detection": "SENDER-EXEC-FREEMAIL",
+  "kind": "detection"
+ },
+ {
+  "repo": "phishing-email-analyzer",
+  "technique": "T1598.003",
+  "source": "src/phishscan/checks.py",
+  "detection": "CONTENT-CREDS",
+  "kind": "detection"
+ },
+ {
+  "repo": "phishing-email-analyzer",
+  "technique": "T1656",
+  "source": "src/phishscan/checks.py",
+  "detection": "AUTH-DMARC",
+  "kind": "detection"
+ },
+ {
+  "repo": "phishing-email-analyzer",
+  "technique": "T1656",
+  "source": "src/phishscan/checks.py",
+  "detection": "SENDER-BRAND-DISPLAY",
+  "kind": "detection"
+ },
+ {
+  "repo": "phishing-email-analyzer",
+  "technique": "T1656",
+  "source": "src/phishscan/checks.py",
+  "detection": "SENDER-EXEC-FREEMAIL",
+  "kind": "detection"
+ },
+ {
+  "repo": "phishing-email-analyzer",
+  "technique": "T1656",
+  "source": "src/phishscan/checks.py",
+  "detection": "SENDER-LOOKALIKE",
+  "kind": "detection"
+ },
+ {
+  "repo": "network-traffic-analyzer",
+  "technique": "T1040",
+  "source": "src/pcapscan/analysis.py",
+  "detection": "NET-CLEARTEXT-FTP",
+  "kind": "detection"
+ },
+ {
+  "repo": "network-traffic-analyzer",
+  "technique": "T1040",
+  "source": "src/pcapscan/analysis.py",
+  "detection": "NET-CLEARTEXT-HTTP",
+  "kind": "detection"
+ },
+ {
+  "repo": "network-traffic-analyzer",
+  "technique": "T1041",
+  "source": "src/pcapscan/analysis.py",
+  "detection": "NET-EXFIL",
+  "kind": "detection"
+ },
+ {
+  "repo": "network-traffic-analyzer",
+  "technique": "T1046",
+  "source": "src/pcapscan/analysis.py",
+  "detection": "NET-SCAN",
+  "kind": "detection"
+ },
+ {
+  "repo": "network-traffic-analyzer",
+  "technique": "T1048",
+  "source": "src/pcapscan/analysis.py",
+  "detection": "NET-EXFIL",
+  "kind": "detection"
+ },
+ {
+  "repo": "network-traffic-analyzer",
+  "technique": "T1048.003",
+  "source": "src/pcapscan/analysis.py",
+  "detection": "NET-DNSTUNNEL",
+  "kind": "detection"
+ },
+ {
+  "repo": "network-traffic-analyzer",
+  "technique": "T1071.001",
+  "source": "src/pcapscan/analysis.py",
+  "detection": "NET-BEACON",
+  "kind": "detection"
+ },
+ {
+  "repo": "network-traffic-analyzer",
+  "technique": "T1071.004",
+  "source": "src/pcapscan/analysis.py",
+  "detection": "NET-DNSTUNNEL",
+  "kind": "detection"
+ },
+ {
+  "repo": "network-traffic-analyzer",
+  "technique": "T1552",
+  "source": "src/pcapscan/analysis.py",
+  "detection": "NET-CLEARTEXT-FTP",
+  "kind": "detection"
+ },
+ {
+  "repo": "network-traffic-analyzer",
+  "technique": "T1552",
+  "source": "src/pcapscan/analysis.py",
+  "detection": "NET-CLEARTEXT-HTTP",
+  "kind": "detection"
+ },
+ {
+  "repo": "ioc-enrichment-dashboard",
+  "technique": "T1071.001",
+  "source": "src/iocdash/providers/local.py",
+  "detection": "botnet_cc",
+  "kind": "enrichment"
+ },
+ {
+  "repo": "ioc-enrichment-dashboard",
+  "technique": "T1071.001",
+  "source": "src/iocdash/providers/local.py",
+  "detection": "c2",
+  "kind": "enrichment"
+ },
+ {
+  "repo": "ioc-enrichment-dashboard",
+  "technique": "T1105",
+  "source": "src/iocdash/providers/local.py",
+  "detection": "malware_download",
+  "kind": "enrichment"
+ },
+ {
+  "repo": "ioc-enrichment-dashboard",
+  "technique": "T1105",
+  "source": "src/iocdash/providers/online.py",
+  "detection": "line 111",
+  "kind": "enrichment"
+ },
+ {
+  "repo": "ioc-enrichment-dashboard",
+  "technique": "T1110",
+  "source": "src/iocdash/providers/local.py",
+  "detection": "bruteforce",
+  "kind": "enrichment"
+ },
+ {
+  "repo": "ioc-enrichment-dashboard",
+  "technique": "T1204.002",
+  "source": "src/iocdash/providers/local.py",
+  "detection": "malware_download",
+  "kind": "enrichment"
+ },
+ {
+  "repo": "ioc-enrichment-dashboard",
+  "technique": "T1204.002",
+  "source": "src/iocdash/providers/local.py",
+  "detection": "payload",
+  "kind": "enrichment"
+ },
+ {
+  "repo": "ioc-enrichment-dashboard",
+  "technique": "T1566.002",
+  "source": "src/iocdash/providers/local.py",
+  "detection": "phishing",
+  "kind": "enrichment"
+ },
+ {
+  "repo": "ioc-enrichment-dashboard",
+  "technique": "T1595",
+  "source": "src/iocdash/providers/online.py",
+  "detection": "line 69",
+  "kind": "enrichment"
+ },
+ {
+  "repo": "ioc-enrichment-dashboard",
+  "technique": "T1595.001",
+  "source": "src/iocdash/providers/local.py",
+  "detection": "scanner",
+  "kind": "enrichment"
+ }
+]

@@ -1,0 +1,27 @@
+# Which files in each repository count as detection logic. Paths are relative to this file;
+# clone the repos next to this one (see README).
+repos:
+  - name: auth-log-attack-detector
+    path: ../auth-log-attack-detector
+    sources:
+      - {glob: "rules/*.yaml", parser: auth-yaml}
+  - name: sigma-detection-ir-lab
+    path: ../sigma-detection-ir-lab
+    sources:
+      - {glob: "rules/*.yml", parser: sigma}
+  - name: kql-threat-hunting
+    path: ../kql-threat-hunting
+    sources:
+      - {glob: "hunts/*.kql", parser: kql}
+  - name: phishing-email-analyzer
+    path: ../phishing-email-analyzer
+    sources:
+      - {glob: "src/phishscan/checks.py", parser: python}
+  - name: network-traffic-analyzer
+    path: ../network-traffic-analyzer
+    sources:
+      - {glob: "src/pcapscan/analysis.py", parser: python}
+  - name: ioc-enrichment-dashboard
+    path: ../ioc-enrichment-dashboard
+    sources:
+      - {glob: "src/iocdash/providers/*.py", parser: python, kind: enrichment}

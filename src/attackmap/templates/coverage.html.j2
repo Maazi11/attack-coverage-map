@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>ATT&amp;CK Coverage</title>
+<style>
+:root{--bg:#0B1220;--panel:#121B2B;--line:#22314A;--text:#E6EDF3;--muted:#8B9BB0;--accent:#4FB3FF}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 Inter,"Segoe UI",system-ui,sans-serif}
+main{max-width:1500px;margin:0 auto;padding:26px 22px}
+h1{font-size:26px;margin:0}h2{font-size:17px;margin:26px 0 10px}.muted{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+.card .l{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}.card .v{font-size:26px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(14,minmax(104px,1fr));gap:8px;overflow-x:auto}
+.col h3{font-size:10px;letter-spacing:.02em;overflow-wrap:anywhere;text-transform:uppercase;color:var(--muted);margin:0 0 6px;min-height:30px}
+.t{border-radius:6px;padding:5px 6px;margin-bottom:5px;font-size:11px;line-height:1.25;border:1px solid var(--line)}
+.t b{display:block;font-family:Consolas,"DejaVu Sans Mono",monospace;font-size:11px}
+.s1{background:#163a5f}.s2{background:#1d5aa6}.s3{background:#2b77d9}.s4{background:#4FB3FF;color:#0B1220}
+.empty{color:#3a4a63;font-size:11px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line)}
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:center;font-size:12px}th{color:var(--muted);font-size:10px;text-transform:uppercase}
+td:first-child,th:first-child{text-align:left}
+.h0{color:#3a4a63}.h1{background:#163a5f}.h2{background:#1d5aa6}.h3{background:#2b77d9}.hx{background:#4FB3FF;color:#0B1220}
+.gap{display:inline-block;border:1px dashed #F5A524;color:#F5A524;border-radius:999px;padding:2px 10px;margin:3px;font-size:12px}
+</style></head><body><main>
+<h1>MITRE ATT&amp;CK coverage · detection portfolio</h1>
+<div class="muted">attackmap v{{ version }} · generated {{ generated }} · score = repositories covering the technique</div>
+<div class="cards">
+ <div class="card"><div class="l">Techniques</div><div class="v">{{ summary.techniques }}</div></div>
+ <div class="card"><div class="l">Detections</div><div class="v">{{ summary.detections }}</div></div>
+ <div class="card"><div class="l">Repositories</div><div class="v">{{ summary.repos }}</div></div>
+ <div class="card"><div class="l">Tactics covered</div><div class="v">{{ summary.tactics_covered }}/{{ summary.tactics_total }}</div></div>
+ <div class="card"><div class="l">In 2+ repos</div><div class="v">{{ summary.multi_repo }}</div></div>
+</div>
+<h2>Coverage by tactic</h2>
+<div class="grid" id="matrix">
+{% for tid, tname in tactics %}<div class="col"><h3>{{ tname }}</h3>
+ {% for c in by_tactic[tid] %}<div class="t s{{ [c.score, 4]|min }}" title="{{ c.detections|join('; ') }}"><b>{{ c.technique }}</b>{{ c.name.split(': ')[-1] }}</div>
+ {% else %}<div class="empty">no coverage</div>{% endfor %}</div>{% endfor %}
+</div>
+<h2>Repositories × tactics (techniques covered)</h2>
+<table id="repos"><tr><th>Repository</th>{% for tid, tname in tactics %}<th>{{ tname }}</th>{% endfor %}</tr>
+{% for r in repos %}<tr><td>{{ r }}</td>{% for tid, tname in tactics %}{% set n = matrix[r][tid] %}<td class="{% if n == 0 %}h0{% elif n == 1 %}h1{% elif n == 2 %}h2{% elif n == 3 %}h3{% else %}hx{% endif %}">{{ n if n else "·" }}</td>{% endfor %}</tr>{% endfor %}
+</table>
+<h2>Planned gaps for the next lab projects</h2>
+<div id="gaps">{% for t, n, tac in gaps %}<span class="gap">{{ t }} {{ n.split(': ')[-1] }}</span>{% endfor %}</div>
+{% if unknown %}<h2>IDs not in the local catalog</h2><p>{{ unknown|join(", ") }}</p>{% endif %}
+</main></body></html>
